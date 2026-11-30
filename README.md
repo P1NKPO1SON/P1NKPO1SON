@@ -18,3 +18,15 @@
 
 
 my very cool friends <3
+
+
+## cool people
+
+| Name | GitHub |
+|------|--------|
+| plvt0z | [@plvt0z](https://github.com/plvt0z) |
+| hallcyon | [@hallcyon](https://github.com/hallcyon) |
+| zolishere | [@zolishere](https://github.com/zolishere) |
+| D1VNEKLZ | [@D1VNEKLZ](https://github.com/D1VNEKLZ) |
+| Z4WARUD0 | [@Z4WARUD0](https://github.com/Z4WARUD0) |
+if I forget you, please mention it in my ata book/strawpage. (FRIENDES WHO MENTIONED ME IN THEIR GITHUB ONLY.)
